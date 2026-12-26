@@ -1,0 +1,245 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Global Safety Net (Default Deny)
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // === Global Primitives ===
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isEmailVerified() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    function isRockKey(key) {
+      return key is string && key in [
+        'andesite',
+        'basalt',
+        'conglomerate',
+        'gabbro',
+        'gneiss',
+        'granite',
+        'limestone',
+        'marble',
+        'obsidian',
+        'pumice',
+        'quartzite',
+        'sandstone'
+      ];
+    }
+
+    // === Validation Blueprints ===
+    function isValidUserProfile(data) {
+      return data.keys().hasAll(['userId', 'displayName', 'email', 'photoUrl', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly(['userId', 'displayName', 'email', 'photoUrl', 'createdAt', 'updatedAt'])
+        && isValidId(data.userId)
+        && data.userId == request.auth.uid
+        && data.displayName is string && data.displayName.size() >= 1 && data.displayName.size() <= 80
+        && data.email is string && data.email.size() <= 160
+        && data.photoUrl is string && data.photoUrl.size() <= 500
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidLeaderboard(data) {
+      return data.keys().hasAll([
+          'userId', 'displayName', 'photoUrl', 'points', 'level',
+          'correctCount', 'wrongCount', 'streak', 'bestStreak',
+          'createdAt', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'userId', 'displayName', 'photoUrl', 'points', 'level',
+          'correctCount', 'wrongCount', 'streak', 'bestStreak',
+          'createdAt', 'updatedAt'
+        ])
+        && isValidId(data.userId)
+        && data.userId == request.auth.uid
+        && data.displayName is string && data.displayName.size() >= 1 && data.displayName.size() <= 80
+        && data.photoUrl is string && data.photoUrl.size() <= 500
+        && data.points is int && data.points >= 0 && data.points <= 1000000
+        && data.level is int && data.level >= 1 && data.level <= 50
+        && data.correctCount is int && data.correctCount >= 0 && data.correctCount <= 100000
+        && data.wrongCount is int && data.wrongCount >= 0 && data.wrongCount <= 100000
+        && data.streak is int && data.streak >= 0 && data.streak <= 100000
+        && data.bestStreak is int && data.bestStreak >= 0 && data.bestStreak <= 100000
+        && data.bestStreak >= data.streak
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidQuizAttempt(data) {
+      return data.keys().hasAll([
+          'userId', 'actualKey', 'guessedKey', 'correct',
+          'pointsAwarded', 'levelAtAttempt', 'confidence', 'mode', 'createdAt'
+        ])
+        && data.keys().hasOnly([
+          'userId', 'actualKey', 'guessedKey', 'correct',
+          'pointsAwarded', 'levelAtAttempt', 'confidence', 'mode', 'createdAt'
+        ])
+        && isValidId(data.userId)
+        && data.userId == request.auth.uid
+        && isRockKey(data.actualKey)
+        && isRockKey(data.guessedKey)
+        && data.correct is bool
+        && (data.correct == (data.actualKey == data.guessedKey))
+        && data.pointsAwarded is int && data.pointsAwarded >= 0 && data.pointsAwarded <= 40
+        && data.levelAtAttempt is int && data.levelAtAttempt >= 1 && data.levelAtAttempt <= 50
+        && data.confidence is number && data.confidence >= 0 && data.confidence <= 100
+        && data.mode is string && data.mode in ['scan', 'challenge']
+        && data.createdAt is timestamp;
+    }
+
+    function isProfileUpdateAction() {
+      return incoming().diff(existing()).affectedKeys().hasOnly(['displayName', 'photoUrl', 'updatedAt']);
+    }
+
+    function isQuizScoreAction() {
+      let ptsDelta = incoming().points - existing().points;
+      let correctDelta = incoming().correctCount - existing().correctCount;
+      let wrongDelta = incoming().wrongCount - existing().wrongCount;
+      return incoming().diff(existing()).affectedKeys().hasOnly([
+          'points', 'level', 'correctCount', 'wrongCount', 'streak', 'bestStreak', 'updatedAt'
+        ])
+        && ptsDelta >= 0 && ptsDelta <= 40
+        && incoming().level >= existing().level
+        && incoming().level <= existing().level + 1
+        && (
+          (
+            correctDelta == 1
+            && wrongDelta == 0
+            && incoming().streak == existing().streak + 1
+            && incoming().bestStreak >= existing().bestStreak
+            && incoming().bestStreak <= existing().bestStreak + 1
+          )
+          || (
+            correctDelta == 0
+            && wrongDelta == 1
+            && incoming().streak == 0
+            && ptsDelta == 0
+            && incoming().bestStreak == existing().bestStreak
+          )
+        );
+    }
+
+    function isBonusScoreAction() {
+      let ptsDelta = incoming().points - existing().points;
+      return incoming().diff(existing()).affectedKeys().hasOnly(['points', 'level', 'updatedAt'])
+        && ptsDelta >= 1 && ptsDelta <= 15
+        && incoming().level >= existing().level
+        && incoming().level <= existing().level + 1;
+    }
+
+    // === Private Student Profile (PII Isolated) ===
+    match /users/{userId} {
+      allow get: if isSignedIn() && isValidId(userId) && isOwner(userId);
+      allow list: if false;
+
+      allow create: if isSignedIn()
+        && isEmailVerified()
+        && isValidId(userId)
+        && isOwner(userId)
+        && isValidUserProfile(incoming())
+        && incoming().email == request.auth.token.email
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+
+      allow update: if isSignedIn()
+        && isValidUserProfile(incoming())
+        && isEmailVerified()
+        && isValidId(userId)
+        && isOwner(userId)
+        && incoming().userId == existing().userId
+        && incoming().email == existing().email
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly(['displayName', 'photoUrl', 'updatedAt']);
+
+      allow delete: if false;
+
+      // Immutable Quiz Attempt History
+      match /quizAttempts/{attemptId} {
+        allow get: if isSignedIn()
+          && isValidId(userId)
+          && isValidId(attemptId)
+          && isOwner(userId);
+
+        allow list: if isSignedIn()
+          && isOwner(userId)
+          && resource.data.userId == request.auth.uid;
+
+        allow create: if isSignedIn()
+          && isEmailVerified()
+          && isValidId(userId)
+          && isValidId(attemptId)
+          && isOwner(userId)
+          && isValidQuizAttempt(incoming())
+          && incoming().createdAt == request.time
+          && exists(/databases/$(database)/documents/users/$(userId));
+
+        allow update, delete: if false;
+      }
+    }
+
+    // === Public Class Leaderboard (No PII) ===
+    match /leaderboard/{userId} {
+      allow get: if isSignedIn() && isValidId(userId);
+
+      allow list: if isSignedIn()
+        && resource.data.userId is string
+        && resource.data.points is int
+        && resource.data.points >= 0;
+
+      allow create: if isSignedIn()
+        && isEmailVerified()
+        && isValidId(userId)
+        && isOwner(userId)
+        && isValidLeaderboard(incoming())
+        && incoming().points == 0
+        && incoming().level == 1
+        && incoming().correctCount == 0
+        && incoming().wrongCount == 0
+        && incoming().streak == 0
+        && incoming().bestStreak == 0
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+
+      allow update: if isSignedIn()
+        && isValidLeaderboard(incoming())
+        && isEmailVerified()
+        && isValidId(userId)
+        && isOwner(userId)
+        && incoming().userId == existing().userId
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && (
+          isProfileUpdateAction()
+          || isQuizScoreAction()
+          || isBonusScoreAction()
+        );
+
+      allow delete: if false;
+    }
+  }
+}

@@ -1,0 +1,692 @@
+{
+  "andesite": {
+    "name": "Andesite",
+    "group": "Igneous",
+    "type": "Igneous (Extrusive/Volcanic)",
+    "texture": "Aphanitic",
+    "description": "Extrusive rock composed of plagioclase feldspar with hornblende, biotite or augite.",
+    "source": "AMEP geology lab leaflets",
+    "uses": [],
+    "earthcomm": {
+      "text": "",
+      "page": ""
+    },
+    "wiki": {
+      "title": "Andesite",
+      "extract": "Andesite is a volcanic rock of intermediate composition. In a general sense, it is the intermediate type between silica-poor basalt and silica-rich rhyolite. It is fine-grained (aphanitic) to porphyritic in texture, and is composed predominantly of sodium-rich plagioclase plus pyroxene or hornblende.",
+      "url": "https://en.wikipedia.org/wiki/Andesite",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "images": [
+      {
+        "file": "1.jpg",
+        "credit": "Smithsonian Institution",
+        "license": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Basaltic_Andesite_from_Paricutin_volcano_in_Mexico_-_Smithsonian_Rock_Sample.jpg"
+      },
+      {
+        "file": "2.jpg",
+        "credit": "Rohitjahnavi",
+        "license": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Volcanic_andesite_rock_from_Narcondam_Island..jpg"
+      },
+      {
+        "file": "3.jpg",
+        "credit": "Gkiseki",
+        "license": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Andesite_outcrop_of_the_Matsue_Formation_II.jpg"
+      },
+      {
+        "file": "4.jpg",
+        "credit": "Gkiseki",
+        "license": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Andesite_outcrop_of_the_Matsue_Formation.jpg"
+      }
+    ]
+  },
+  "basalt": {
+    "name": "Basalt",
+    "group": "Igneous",
+    "type": "Igneous (Extrusive/Volcanic)",
+    "texture": "Aphanitic",
+    "description": "Extrusive rock composed of plagioclase and pyroxene, occasionally olivine. Dark colored.",
+    "source": "AMEP geology lab leaflets",
+    "uses": [],
+    "earthcomm": {
+      "text": "",
+      "page": ""
+    },
+    "wiki": {
+      "title": "Basalt",
+      "extract": "Basalt ; buh-SALT) is an aphanitic (fine-grained) extrusive igneous rock formed from the rapid cooling of low-viscosity lava rich in magnesium and iron exposed at or very near the surface of a rocky planet or moon. More than 90% of all volcanic rock on Earth is basalt. Rapid-cooling, fine-grained basalt has the same chemical composition and mineralogy as slow-cooling, coarse-grained gabbro. The eruption of basalt lava is observed by geologists at about 20 volcanoes per year. Basalt is also an important rock type on other planetary bodies in the Solar System. For example, the bulk of the plains of Venus, which cover ~80% of the surface, are basaltic; the lunar maria are plains of flood-basaltic lava flows; and basalt is a common rock on the surface of Mars.",
+      "url": "https://en.wikipedia.org/wiki/Basalt",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "images": [
+      {
+        "file": "1.jpg",
+        "credit": "Boris Lobastov",
+        "license": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Basalt_thin_section.jpg"
+      },
+      {
+        "file": "2.jpg",
+        "credit": "Vyacheslav Argenberg",
+        "license": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Ergaki,_Mountain_valley,_Basalt_and_granite_rocks,_Sayan_Mountains,_Russia.jpg"
+      },
+      {
+        "file": "3.jpg",
+        "credit": "Vyacheslav Argenberg",
+        "license": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Ergaki,_Massive_granite_and_basalt_rocks_in_stone_run,_Sayan_Mountains,_Russia.jpg"
+      },
+      {
+        "file": "4.jpg",
+        "credit": "Vyacheslav Argenberg",
+        "license": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Ergaki,_Massive_basalt_and_granite_rocks,_Sayan_Mountains,_Russia.jpg"
+      }
+    ]
+  },
+  "breccia": {
+    "name": "Breccia",
+    "group": "Sedimentary",
+    "type": "Sedimentary (Clastic)",
+    "texture": "Angular fragments",
+    "description": "Composed of re-consolidated angular fragments of gravel- and/or sand-sized particles.",
+    "source": "AMEP geology lab leaflets",
+    "uses": [],
+    "earthcomm": {
+      "text": "",
+      "page": ""
+    },
+    "wiki": {
+      "title": "Breccia",
+      "extract": "Breccia is a clastic rock composed of angular, coarse fragments bound by a finer-grained matrix and/or cement.",
+      "url": "https://en.wikipedia.org/wiki/Breccia",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "images": [
+      {
+        "file": "1.jpg",
+        "credit": "ErikAbner",
+        "license": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Neugrund_breccia_rock_in_Keibu_bay,_Estonia.jpg"
+      },
+      {
+        "file": "2.jpg",
+        "credit": "James St. John",
+        "license": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Lithic_breccia_(Quaternary;_Flint_Ridge,_Ohio,_USA)_3.jpg"
+      },
+      {
+        "file": "3.jpg",
+        "credit": "James St. John",
+        "license": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Breccia_(hydrothermal_vein_rock_from_mine_near_Joachimsthal,_Bohemia).jpg"
+      },
+      {
+        "file": "4.jpg",
+        "credit": "James St. John",
+        "license": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Clinker-bed_breccia_(Wasatch_Formation,_Lower_Eocene;_coal_fire_metamorphism_at_19_ka,_Late_Pleistocene;_large_block_at_Interstate_90_west-bound_hilltop_rest_area,_east_of_Buffalo,_Powder_River_Basin,_Wyoming,_USA)_4_(19942408800).jpg"
+      }
+    ]
+  },
+  "conglomerate": {
+    "name": "Conglomerate",
+    "group": "Sedimentary",
+    "type": "Sedimentary (Clastic)",
+    "texture": "Rounded fragments",
+    "description": "Composed of re-consolidated rounded, water-worn gravel and sand particles.",
+    "source": "AMEP geology lab leaflets",
+    "uses": [],
+    "earthcomm": {
+      "text": "",
+      "page": ""
+    },
+    "wiki": {
+      "title": "Conglomerate (geology)",
+      "extract": "Conglomerate is a sedimentary rock made up of rounded gravel-sized pieces of rock surrounded by finer-grained sediments. The larger fragments within conglomerate are called clasts, while the finer sediment surrounding the clasts is called the matrix. The clasts and matrix are typically cemented by calcium carbonate, iron oxide, silica, or hardened clay.",
+      "url": "https://en.wikipedia.org/wiki/Conglomerate_(geology)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "images": [
+      {
+        "file": "1.jpg",
+        "credit": "Roy Parkhouse",
+        "license": "CC BY-SA 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Conglomerate_rock_called_puddingstone._-_geograph.org.uk_-_480555.jpg"
+      },
+      {
+        "file": "2.jpg",
+        "credit": "Dexter Perkins",
+        "license": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Conglomerate_(GeoDIL_number_-_10).jpg"
+      },
+      {
+        "file": "3.jpg",
+        "credit": "Richard Dorrell",
+        "license": "CC BY-SA 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Triassic_conglomerate_rock_-_geograph.org.uk_-_3496766.jpg"
+      },
+      {
+        "file": "4.jpg",
+        "credit": "Rose and Trev Clough",
+        "license": "CC BY-SA 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Conglomerate_rock,_Corsewall_Point_-_geograph.org.uk_-_877196.jpg"
+      }
+    ]
+  },
+  "gabbro": {
+    "name": "Gabbro",
+    "group": "Igneous",
+    "type": "Igneous (Intrusive/Plutonic)",
+    "texture": "Phaneritic",
+    "description": "Crystalline plutonic rock composed of plagioclase feldspar with minor amounts of augite.",
+    "source": "AMEP geology lab leaflets",
+    "uses": [],
+    "earthcomm": {
+      "text": "",
+      "page": ""
+    },
+    "wiki": {
+      "title": "Gabbro",
+      "extract": "Gabbro is a phaneritic (coarse-grained), mafic, intrusive igneous rock formed from the slow cooling magma into a holocrystalline mass deep beneath the Earth's surface. Slow-cooling, coarse-grained gabbro has the same chemical composition and mineralogy as rapid-cooling, fine-grained basalt. Much of the Earth's oceanic crust is made of gabbro, formed at mid-ocean ridges. Gabbro is also found as plutons associated with continental volcanism. Due to its variant nature, the term gabbro may be applied loosely to a wide range of intrusive rocks, many of which are merely \"gabbroic\". It is often called \"black granite\" commercially, just as other intrusive rocks are called \"granite\" in the dimension stone industry. By rough analogy, gabbro is to basalt as granite is to rhyolite.",
+      "url": "https://en.wikipedia.org/wiki/Gabbro",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "images": [
+      {
+        "file": "1.jpg",
+        "credit": "Wilson44691 (Mark A. Wilson at the Wayback Machine, Department of Geology, The College of Wooster).",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:GabbroRockCreek1.jpg"
+      },
+      {
+        "file": "2.jpg",
+        "credit": "James St. John",
+        "license": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Gabbro_(Duluth_Complex,_Mesoproterozoic,_1099_Ma;_Rt._1_roadcut_between_Heart_Lake_%26_Little_Spring_Lake,_Minnesota,_USA)_5.jpg"
+      },
+      {
+        "file": "3.jpg",
+        "credit": "Darla Sondrol",
+        "license": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Hypersthene_gabbro_(GeoDIL_number_-_452).jpg"
+      },
+      {
+        "file": "4.jpg",
+        "credit": "PrAT Antik LTD archive",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Luhove_gabbro_quarry_open_pit_Zhytomyr_Oblast_Ukraine_03.jpg"
+      }
+    ]
+  },
+  "garnet_schist": {
+    "name": "Garnet Schist",
+    "group": "Metamorphic",
+    "type": "Metamorphic (Foliated)",
+    "texture": "Foliated",
+    "description": "Composed primarily of small flakes of mica with larger crystals of garnet.",
+    "source": "AMEP geology lab leaflets",
+    "uses": [],
+    "earthcomm": {
+      "text": "",
+      "page": ""
+    },
+    "wiki": {
+      "title": "Schist",
+      "extract": "Schist is a medium-grained metamorphic rock generally derived from fine-grained sedimentary rock, like shale. It shows pronounced schistosity. This means that the rock is composed of mineral grains easily seen with a low-power hand lens, oriented in such a way that the rock is easily split into thin flakes or plates. This texture reflects a high content of platy minerals, such as mica, talc, chlorite, or graphite. These are often interleaved with more granular minerals, such as feldspar or quartz.",
+      "url": "https://en.wikipedia.org/wiki/Schist",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "images": [
+      {
+        "file": "1.jpg",
+        "credit": "James St. John",
+        "license": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Garnet-mica_schist_(Gassetts,_Vermont,_USA)_2.jpg"
+      },
+      {
+        "file": "2.jpg",
+        "credit": "James St. John",
+        "license": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Garnet-mica_schist_(Gassetts,_Vermont,_USA)_1.jpg"
+      },
+      {
+        "file": "3.jpg",
+        "credit": "Randolph Black from Grass Lake, MI, United States",
+        "license": "PDM-owner",
+        "page": "https://commons.wikimedia.org/wiki/File:Garnet-mica_Schist_01_10x_(25785512598).jpg"
+      },
+      {
+        "file": "4.jpg",
+        "credit": "Graeme Churchard (GOC53) https://www.flickr.com/people/graeme/",
+        "license": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Garnet_Mica_Schist_Syros_Greece.jpg"
+      }
+    ]
+  },
+  "gneiss": {
+    "name": "Gneiss",
+    "group": "Metamorphic",
+    "type": "Metamorphic (Foliated)",
+    "texture": "Foliated (layered)",
+    "description": "May form from granites or sedimentary rocks; typically shows layering of mica, quartz and feldspar.",
+    "source": "AMEP geology lab leaflets",
+    "uses": [],
+    "earthcomm": {
+      "text": "",
+      "page": ""
+    },
+    "wiki": {
+      "title": "Gneiss",
+      "extract": "Gneiss is a common and widely distributed type of metamorphic rock. It is formed by high-temperature and high-pressure metamorphic processes acting on formations composed of igneous or sedimentary rocks. This rock is formed under pressures ranging from 2 to 15 kbar, sometimes even more, and temperatures over 300 °C (572 °F). Gneiss nearly always shows a banded texture characterized by alternating darker and lighter colored bands and without a distinct cleavage.",
+      "url": "https://en.wikipedia.org/wiki/Gneiss",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "images": [
+      {
+        "file": "1.jpg",
+        "credit": "No machine-readable author provided. Siim assumed (based on copyright claims).",
+        "license": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Gneiss.jpg"
+      },
+      {
+        "file": "2.jpg",
+        "credit": "fabio sassi",
+        "license": "CC BY-SA 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Gneiss_rock_at_Scar_Farm_-_geograph.org.uk_-_2446101.jpg"
+      },
+      {
+        "file": "3.jpg",
+        "credit": "Chris Light",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Rock_Gneiss_5174.jpg"
+      },
+      {
+        "file": "4.jpg",
+        "credit": "James St. John",
+        "license": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Gneiss_with_mafic_enclave_(Archean;_Norris_South_roadcut,_Madison_County,_Montana,_USA)_2_(44803636724).jpg"
+      }
+    ]
+  },
+  "granite": {
+    "name": "Granite",
+    "group": "Igneous",
+    "type": "Igneous (Intrusive/Plutonic)",
+    "texture": "Phaneritic",
+    "description": "Crystalline plutonic rock composed mainly of sodium/potassium feldspar and quartz, with hornblende and mica as common accessory minerals.",
+    "source": "AMEP geology lab leaflets",
+    "uses": [],
+    "earthcomm": {
+      "text": "",
+      "page": ""
+    },
+    "wiki": {
+      "title": "Granite",
+      "extract": "Granite is a coarse-grained (phaneritic) intrusive igneous rock composed mostly of quartz, alkali feldspar, mica and plagioclase. It forms from magma with a high content of silica and alkali metal oxides that slowly cools and solidifies underground. It is common in the continental crust of Earth, where it is found in igneous intrusions. These range in size from dikes only a few centimeters across to batholiths exposed over hundreds of square kilometers.",
+      "url": "https://en.wikipedia.org/wiki/Granite",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "images": [
+      {
+        "file": "1.jpg",
+        "credit": "Giles Laurent",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:198_Granite_rock_in_La_Digue_Island_at_sunset_Photo_by_Giles_Laurent.jpg"
+      },
+      {
+        "file": "2.jpg",
+        "credit": "Vyacheslav Argenberg",
+        "license": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Hampi,_India,_Rocky_landscape_of_Hampi,_Granite_rocks_of_Matanga_Hill.jpg"
+      },
+      {
+        "file": "3.jpg",
+        "credit": "Vyacheslav Argenberg",
+        "license": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Ergaki,_Parabola_granite_rock_formation,_Sayan_Mountains,_Russia.jpg"
+      },
+      {
+        "file": "4.jpg",
+        "credit": "W.carter",
+        "license": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Granite_cliff_with_feldspar_crystals_in_Loddebo_2.jpg"
+      }
+    ]
+  },
+  "limestone": {
+    "name": "Limestone",
+    "group": "Sedimentary",
+    "type": "Sedimentary (Chemical)",
+    "texture": "Fine-crystalline",
+    "description": "Consists mainly of calcium carbonate, which yields lime when subjected to extreme heat.",
+    "source": "AMEP geology lab leaflets",
+    "uses": [],
+    "earthcomm": {
+      "text": "",
+      "page": ""
+    },
+    "wiki": {
+      "title": "Limestone",
+      "extract": "Limestone is a type of carbonate sedimentary rock which is the main source of the material lime. It is composed mostly of the minerals calcite and aragonite, which are different crystal forms of calcium carbonate CaCO3. Limestone forms when these minerals precipitate out of water containing dissolved calcium. This can take place through both biological and nonbiological processes, though biological processes, such as the accumulation of corals and shells in the sea, have likely been more important for the last 540 million years. Limestone often contains fossils which provide scientists with information on ancient environments and on the evolution of life.",
+      "url": "https://en.wikipedia.org/wiki/Limestone",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "images": [
+      {
+        "file": "1.jpg",
+        "credit": "Ingolfson",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Limestone_Formation_In_Waitomo.jpg"
+      },
+      {
+        "file": "2.jpg",
+        "credit": "Trevor Littlewood",
+        "license": "CC BY-SA 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Limestone_rock_bands_-_geograph.org.uk_-_5763897.jpg"
+      },
+      {
+        "file": "3.jpg",
+        "credit": "ANBARASU THIRAVIYAM",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Limestone_varities.jpg"
+      },
+      {
+        "file": "4.jpg",
+        "credit": "Mick Garratt",
+        "license": "CC BY-SA 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Pasture_with_lots_of_limestone_rock_-_geograph.org.uk_-_5804049.jpg"
+      }
+    ]
+  },
+  "marble": {
+    "name": "Marble",
+    "group": "Metamorphic",
+    "type": "Metamorphic (Non-foliated)",
+    "texture": "Crystalline",
+    "description": "Re-crystallized limestone (calcium carbonate), typically white; other minerals can color it green, pink, gray or black.",
+    "source": "AMEP geology lab leaflets",
+    "uses": [],
+    "earthcomm": {
+      "text": "",
+      "page": ""
+    },
+    "wiki": {
+      "title": "Marble",
+      "extract": "Marble is a metamorphic rock consisting of carbonate minerals, most commonly calcite (CaCO3) or dolomite (CaMg(CO3)2), that have recrystallized under the influence of heat and pressure. It has a crystalline texture, and is typically not foliated (layered), although there are exceptions.",
+      "url": "https://en.wikipedia.org/wiki/Marble",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "images": [
+      {
+        "file": "1.jpg",
+        "credit": "Anushka10patel",
+        "license": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Talc_and_marble_rock_2026.jpg"
+      },
+      {
+        "file": "2.jpg",
+        "credit": "Archies2804",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Marble_Rock_Bhedaghat.jpg"
+      },
+      {
+        "file": "3.jpg",
+        "credit": "James St. John",
+        "license": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Statuarietto_White_Marble_(Apuan_Marble_Formation,_Tertiary_metamorphism_of_Jurassic_limestones;_Carrara_region,_Italy)_6_(40899027645).jpg"
+      },
+      {
+        "file": "4.jpg",
+        "credit": "Ross",
+        "license": "CC BY-SA 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Rock_strata,_Marble_Hill_Strand_-_geograph.org.uk_-_774552.jpg"
+      }
+    ]
+  },
+  "obsidian": {
+    "name": "Obsidian",
+    "group": "Igneous",
+    "type": "Igneous (Extrusive/Volcanic)",
+    "texture": "Aphanitic (glassy)",
+    "description": "Glassy volcanic rock formed by the rapid cooling of rhyolitic lavas.",
+    "source": "AMEP geology lab leaflets",
+    "uses": [],
+    "earthcomm": {
+      "text": "",
+      "page": ""
+    },
+    "wiki": {
+      "title": "Obsidian",
+      "extract": "Obsidian is a naturally occurring volcanic glass formed when lava extruded from a volcano cools rapidly with minimal crystal growth. It is an igneous rock. Produced from felsic lava, obsidian is rich in the lighter elements such as silicon, oxygen, aluminium, sodium, and potassium. It is commonly found within the margins of rhyolitic lava flows known as obsidian flows. These flows have a high content of silica, giving them a high viscosity. The high viscosity inhibits the diffusion of atoms through the lava, which inhibits the first step (nucleation) in the formation of mineral crystals. Together with rapid cooling, this results in a natural glass forming from the lava.",
+      "url": "https://en.wikipedia.org/wiki/Obsidian",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "images": [
+      {
+        "file": "1.jpg",
+        "credit": "James St. John",
+        "license": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Obsidian_8.jpg"
+      },
+      {
+        "file": "2.jpg",
+        "credit": "James St. John",
+        "license": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Obsidian_4.jpg"
+      },
+      {
+        "file": "3.jpg",
+        "credit": "James St. John",
+        "license": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Obsidian_27.jpg"
+      },
+      {
+        "file": "4.jpg",
+        "credit": "James St. John",
+        "license": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Obsidian_18.jpg"
+      }
+    ]
+  },
+  "pumice": {
+    "name": "Pumice",
+    "group": "Igneous",
+    "type": "Igneous (Extrusive/Volcanic)",
+    "texture": "Aphanitic (glassy), bubbly",
+    "description": "Light-colored volcanic rock of rhyolitic composition; its texture results from bubbles formed by escaping gases.",
+    "source": "AMEP geology lab leaflets",
+    "uses": [],
+    "earthcomm": {
+      "text": "",
+      "page": ""
+    },
+    "wiki": {
+      "title": "Pumice",
+      "extract": "Pumice, called pumicite in its powdered or dust form, is a volcanic rock that consists of extremely vesicular rough-textured volcanic glass, which may or may not contain crystals. It is typically light-colored. Scoria is another vesicular volcanic rock that differs from pumice in having larger vesicles, thicker vesicle walls, and being dark-colored and denser.",
+      "url": "https://en.wikipedia.org/wiki/Pumice",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "images": [
+      {
+        "file": "1.jpg",
+        "credit": "Ambuj Saxena",
+        "license": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Pumice_Stone.jpg"
+      },
+      {
+        "file": "2.jpg",
+        "credit": "Ebiojo",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:A_pumice_stone.jpg"
+      },
+      {
+        "file": "3.jpg",
+        "credit": "ScoriaPumice",
+        "license": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Dacitic_pumice_(Holocene,_Mt._St_Helens).jpg"
+      },
+      {
+        "file": "4.jpg",
+        "credit": "Benjamint444",
+        "license": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Pumice_stone444.jpg"
+      }
+    ]
+  },
+  "quartzite": {
+    "name": "Quartzite",
+    "group": "Metamorphic",
+    "type": "Metamorphic (Non-foliated)",
+    "texture": "Re-crystallized",
+    "description": "Metamorphosed sandstone, partially re-crystallized; minerals such as hematite can color it red.",
+    "source": "AMEP geology lab leaflets",
+    "uses": [],
+    "earthcomm": {
+      "text": "",
+      "page": ""
+    },
+    "wiki": {
+      "title": "Quartzite",
+      "extract": "Quartzite is a hard, non-foliated metamorphic rock that was originally pure quartz sandstone. Sandstone is converted into quartzite through heating and pressure usually related to tectonic compression within orogenic belts, and hence quartzite is a metasandstone. Pure quartzite is usually white to grey, though quartzites often occur in various shades of pink and red due to varying amounts of hematite. Other colors, such as yellow, green, blue and orange, are due to other minerals.",
+      "url": "https://en.wikipedia.org/wiki/Quartzite",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "images": [
+      {
+        "file": "1.jpg",
+        "credit": "Tim Kiser",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Rockfall_block_of_Sioux_Quartzite_in_Blue_Mounds_State_Park,_Minnesota,_August_11,_2025_(5184).jpg"
+      },
+      {
+        "file": "2.jpg",
+        "credit": "ToxicFlame427",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Palisades_-_Garretson,_SD_(8-20-26)_Quartzite_Pillar.jpg"
+      },
+      {
+        "file": "3.jpg",
+        "credit": "ToxicFlame427",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Quartzite_Pillar_Formations_-_Garretson,_South_Dakota_(8-30-26).jpg"
+      },
+      {
+        "file": "4.jpg",
+        "credit": "ToxicFlame427",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Quartzite_Wall_Palisades_-_Garretson,_South_Dakota_(8-31-26).jpg"
+      }
+    ]
+  },
+  "sandstone": {
+    "name": "Sandstone",
+    "group": "Sedimentary",
+    "type": "Sedimentary (Clastic)",
+    "texture": "Sand-sized grains",
+    "description": "Composed of sand-sized particles cemented together by calcite, silica and/or iron oxides.",
+    "source": "AMEP geology lab leaflets",
+    "uses": [],
+    "earthcomm": {
+      "text": "",
+      "page": ""
+    },
+    "wiki": {
+      "title": "Sandstone",
+      "extract": "Sandstone is a clastic sedimentary rock composed mainly of sand-sized silicate grains, cemented together by other minerals. Sandstones comprise about 20–25% of all sedimentary rocks.",
+      "url": "https://en.wikipedia.org/wiki/Sandstone",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "images": [
+      {
+        "file": "1.jpg",
+        "credit": "kallerna",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:White_Sandstone_Mountains_Gerakas_4.jpg"
+      },
+      {
+        "file": "2.jpg",
+        "credit": "Óðinn",
+        "license": "CC BY-SA 2.5 ca",
+        "page": "https://commons.wikimedia.org/wiki/File:Aztec_Sandstone_-_Red_Rock_Canyon.jpg"
+      },
+      {
+        "file": "3.jpg",
+        "credit": "Quasquith",
+        "license": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:National_Rock_Garden_-_Hawkesbury_Sandstone.jpg"
+      },
+      {
+        "file": "4.jpg",
+        "credit": "IveGoneAway",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Ogallala,_Valentine,_opaline_sandstone,_Rush_County,_KS_20200607_172321.jpg"
+      }
+    ]
+  },
+  "tuff": {
+    "name": "Tuff",
+    "group": "Igneous",
+    "type": "Igneous (Extrusive/Volcanic)",
+    "texture": "Aphanitic",
+    "description": "Formed from compacted volcanic fragments.",
+    "source": "AMEP geology lab leaflets",
+    "uses": [],
+    "earthcomm": {
+      "text": "",
+      "page": ""
+    },
+    "wiki": {
+      "title": "Tuff",
+      "extract": "Tuff is a type of rock made of volcanic ash ejected from a vent during a volcanic eruption. Following ejection and deposition, the ash lithifies into solid rock. Rock that contains greater than 75% ash is considered tuff, while rock containing 25–75% ash is described as tuffaceous. A pyroclastic rock containing 25–75% volcanic bombs or volcanic blocks is called tuff breccia. Tuff composed of sandy volcanic material can be referred to as volcanic sandstone.",
+      "url": "https://en.wikipedia.org/wiki/Tuff",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "images": [
+      {
+        "file": "1.jpg",
+        "credit": "The Cosmonaut",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Volcanic_tuff_-_Lomba_do_Vasco.jpg"
+      },
+      {
+        "file": "2.jpg",
+        "credit": "Jstuby",
+        "license": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Rhyolite_tuff_of_Smith_Rock_2.jpg"
+      },
+      {
+        "file": "3.jpg",
+        "credit": "Jstuby",
+        "license": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Rhyolite_tuff_of_Smith_Rock.jpg"
+      },
+      {
+        "file": "4.jpg",
+        "credit": "Jstuby",
+        "license": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Joe_Lott_Tuff_sample_Jl1.jpg"
+      }
+    ]
+  }
+}

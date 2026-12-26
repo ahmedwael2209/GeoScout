@@ -1,0 +1,6 @@
+{
+  "name": "GeoScout",
+  "description": "Rock identification lab powered by Gemini Vision with a searchable EarthComm geological reference catalog and editable AI configuration.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

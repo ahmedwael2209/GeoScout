@@ -34,26 +34,32 @@ GeoScout is an interactive web-based geology lab designed to identify and study 
 
 ## Getting Started (Local Development)
 
-### 1. Install dependencies
+### 1. Download or clone the repository
+```bash
+git clone <your-repo-url>
+cd <repo-folder>
+```
+
+### 2. Install dependencies
 ```bash
 npm install
 ```
 
-### 2. Configure environment variables
-Create a `.env` file based on `.env.example`:
+### 3. Configure environment variables
+Copy `.env.example` to `.env` and fill in your own keys (optional for offline `.tflite` scanning):
 ```env
 GEMINI_API_KEY="your_optional_gemini_api_key"
 VITE_GOOGLE_MAPS_API_KEY="your_google_maps_api_key"
 APP_URL="http://localhost:3000"
 ```
 
-### 3. Run the app
+### 4. Run the app
 ```bash
 npm run dev
 ```
 Then open `http://localhost:3000`.
 
-### 4. Build for production
+### 5. Build & check types
 ```bash
 npm run build
 npm run lint
@@ -61,7 +67,6 @@ npm run lint
 
 ## Bundled Model Files
 
-Place your Teachable Machine / TensorFlow Lite export inside `public/model/`:
 ```text
 public/model/
 ├── model_unquant.tflite
@@ -82,4 +87,25 @@ The app automatically detects and loads any `.tflite` model placed in `public/mo
    ```bash
    python3 start_pi.py
    ```
-4. Open `http://localhost
+4. Open `http://localhost:5000` in Chromium — no internet, Node.js, or `pip install` required.
+
+## Project Structure
+
+```text
+├── public/
+│   ├── model/              # Bundled model_unquant.tflite & labels.txt
+│   └── wasm/               # LiteRT WebAssembly runtime files
+├── scripts/pi/             # Raspberry Pi offline server & ZIP packager
+├── src/
+│   ├── assets/images/      # Studio photographs for all 12 rock specimens
+│   ├── components/         # Catalog, Scanner, Quiz Hub, Compare, Egypt Map, AI File
+│   ├── context/            # Firebase Auth & student progress context
+│   ├── data/               # 12-rock catalog & Egypt quarry search queries
+│   ├── lib/                # Firebase initialization & Firestore helpers
+│   └── utils/              # TFLite runner, quiz logic, mastery & badge helpers
+└── server.ts               # Express backend (API routes & static hosting)
+```
+
+## License
+
+This project is open for educational and non-commercial use.

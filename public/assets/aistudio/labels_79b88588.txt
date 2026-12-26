@@ -1,0 +1,12 @@
+0 andesite
+1 basalt
+2 conglomerate
+3 gabbro
+4 gneiss
+5 granite
+6 limestone
+7 marble
+8 quartzite
+9 sandstone
+10 Obsidian
+11 pumice

@@ -1,0 +1,355 @@
+{
+  "_source_note": "EarthComm sections: summarised in our own words from EarthComm: Project-Based Space and Earth System Science (It's About Time, 2012). Other sections: general geology references and Egyptian quarry literature. Check with your teacher.",
+  "granite": {
+    "uses": [
+      "Building stone, wall cladding, steps, paving and kerbstones",
+      "Polished countertops, floor tiles and monuments",
+      "Crushed stone for concrete aggregate and railway ballast"
+    ],
+    "locations": {
+      "egypt": [
+        "Aswan area (Aswan granite quarries; ancient obelisks)",
+        "Red Sea Hills and the rest of the Eastern Desert (e.g. Wadi Allaqi area)",
+        "South Sinai"
+      ],
+      "world": [
+        "Scandinavia and Scotland",
+        "Brazil and India",
+        "Eastern and north-eastern USA (e.g. Vermont, New Hampshire)"
+      ]
+    },
+    "identify": [
+      "Coarse grains: you can see interlocking crystals without a lens",
+      "Light colours: pink, grey or white feldspar, glassy grey quartz and black specks of mica or hornblende",
+      "No layering or banding (gneiss is banded)",
+      "Lighter and richer in quartz than gabbro, which is dark and has no quartz"
+    ],
+    "notes_source": "EarthComm sections: summarised in our own words from EarthComm: Project-Based Space and Earth System Science (It's About Time, 2012). Other sections: general geology references and Egyptian quarry literature. Check with your teacher.",
+    "earthcomm": {
+      "text": "Granite forms from silica-rich magma that cools slowly below the surface, which is why it is coarse grained. Its light colour (white, light grey or pink) comes from quartz, potassium feldspar and mica. The same magma erupted at the surface cools fast and forms rhyolite. Granite seen at the surface was brought up by uplift and erosion. Granite is also quarried in large blocks as dimension stone.",
+      "page": "Ch. 3, pp. 290-291; Ch. 7, p. 806"
+    }
+  },
+  "basalt": {
+    "uses": [
+      "Crushed stone for road base, concrete aggregate and railway ballast",
+      "Paving blocks and dimension stone",
+      "Basalt fibre for insulation and reinforcement; cast basalt for wear-resistant liners"
+    ],
+    "locations": {
+      "egypt": [
+        "Widan el-Faras, Gebel Qatrani, Fayoum (Oligocene lava flows, quarried since the Old Kingdom for temple paving)",
+        "Other Cenozoic basalt sheets in northern Egypt, e.g. near Cairo (check local sources)"
+      ],
+      "world": [
+        "Hawaii and Iceland",
+        "Deccan Traps (India) and Columbia River basalts (USA)",
+        "Giant's Causeway (Northern Ireland); most of the ocean floor"
+      ]
+    },
+    "identify": [
+      "Dark grey to black and fine-grained: crystals are too small to see",
+      "Heavy and dense; often has small gas holes (vesicles), sometimes tiny green olivine crystals",
+      "Much darker than andesite and granite; dull, not glassy like obsidian",
+      "Same chemistry as gabbro, but gabbro has visible crystals"
+    ],
+    "notes_source": "EarthComm sections: summarised in our own words from EarthComm: Project-Based Space and Earth System Science (It's About Time, 2012). Other sections: general geology references and Egyptian quarry literature. Check with your teacher.",
+    "earthcomm": {
+      "text": "Basalt is a dark (black to dark green) extrusive rock rich in iron and magnesium. It is the most common rock on Earth's surface and the main rock of the oceanic crust. It forms where plates spread apart and over mantle hot spots, as in Hawaii and Iceland. Gabbro is its coarse-grained intrusive counterpart.",
+      "page": "Ch. 3, p. 291"
+    }
+  },
+  "andesite": {
+    "uses": [
+      "Crushed stone for roads and concrete aggregate",
+      "Building and decorative stone",
+      "Imperial porphyry (purple andesite/dacite porphyry) was a luxury stone of the Roman Empire",
+      "Andesitic volcanic arcs often host copper and gold deposits"
+    ],
+    "locations": {
+      "egypt": [
+        "Dokhan Volcanics of the Eastern Desert; Gebel Dokhan (ancient Mons Porphyrites) in the Red Sea Hills, source of imperial porphyry"
+      ],
+      "world": [
+        "The Andes (the rock is named after them)",
+        "Pacific Ring of Fire: Japan, Indonesia, Cascades (USA), New Zealand",
+        "Central America"
+      ]
+    },
+    "identify": [
+      "Medium grey, brownish or purplish with a fine-grained groundmass",
+      "Often has visible larger crystals (white plagioclase, dark hornblende) in the fine groundmass",
+      "Lighter than basalt, darker than rhyolite",
+      "Unlike granite, the groundmass crystals are too small to see"
+    ],
+    "notes_source": "EarthComm sections: summarised in our own words from EarthComm: Project-Based Space and Earth System Science (It's About Time, 2012). Other sections: general geology references and Egyptian quarry literature. Check with your teacher.",
+    "earthcomm": {
+      "text": "Andesite is an extrusive rock of mixed (intermediate) composition and mixed colour, named after the Andes where it is abundant. Its intrusive equivalent is diorite. It forms where an oceanic plate is subducted beneath a continental plate and the rising magma melts some continental rock.",
+      "page": "Ch. 3, p. 291"
+    }
+  },
+  "gabbro": {
+    "uses": [
+      "Crushed stone for aggregate and road base",
+      "Polished dimension stone sold as 'black granite' (countertops, monuments, tiles)",
+      "Layered gabbro intrusions can host nickel, copper and platinum ores"
+    ],
+    "locations": {
+      "egypt": [
+        "Precambrian basement rocks (Arabian-Nubian Shield) of the Eastern Desert and Sinai, e.g. in ophiolite complexes"
+      ],
+      "world": [
+        "Lower oceanic crust (seen in ophiolites)",
+        "Bushveld Complex (South Africa)",
+        "Duluth Complex (USA), Skye (Scotland), Norway"
+      ]
+    },
+    "identify": [
+      "Coarse-grained and dark: grey-black to green-black",
+      "Visible crystals of grey plagioclase and dark pyroxene; no quartz",
+      "Heavier and darker than granite",
+      "Same composition as basalt, but the crystals are large enough to see"
+    ],
+    "notes_source": "EarthComm sections: summarised in our own words from EarthComm: Project-Based Space and Earth System Science (It's About Time, 2012). Other sections: general geology references and Egyptian quarry literature. Check with your teacher.",
+    "earthcomm": {
+      "text": "Gabbro is the coarse-grained, intrusive counterpart of basalt. It is dark, rich in iron and magnesium minerals, contains no quartz, and is common deep in the oceanic crust. In the classification table it sits with diorite and granite as the dark, quartz-free member of the coarse-grained rocks.",
+      "page": "Ch. 3, p. 291"
+    }
+  },
+  "obsidian": {
+    "uses": [
+      "Surgical scalpel blades and cutting tools (extremely sharp edge)",
+      "Ornamental stone and jewellery",
+      "Historically: arrowheads, knives and mirrors"
+    ],
+    "locations": {
+      "egypt": [
+        "Rare in Egypt: it forms in young volcanic areas and is not typical of Egyptian rocks"
+      ],
+      "world": [
+        "Iceland, Italy (Lipari), Turkey (Cappadocia)",
+        "Mexico, Armenia, Japan",
+        "USA (Oregon, Yellowstone)"
+      ]
+    },
+    "identify": [
+      "Glassy and shiny, usually black (sometimes brown or green)",
+      "Breaks with smooth curved (conchoidal) surfaces and razor-sharp edges: handle with care",
+      "No visible crystals and no layers",
+      "Basalt is also black but dull and fine-grained, not glassy"
+    ],
+    "notes_source": "EarthComm sections: summarised in our own words from EarthComm: Project-Based Space and Earth System Science (It's About Time, 2012). Other sections: general geology references and Egyptian quarry literature. Check with your teacher.",
+    "earthcomm": {
+      "text": "Obsidian is a glassy igneous rock. It forms when lava cools so quickly that crystals have no time to grow, which is why it shows no crystal grains.",
+      "page": "Ch. 3, p. 290"
+    }
+  },
+  "pumice": {
+    "uses": [
+      "Abrasive for stone-washing denim, polishing and cleaning; skin-care pumice stones",
+      "Lightweight concrete and blocks; thermal insulation",
+      "Natural pozzolan added to cement",
+      "Soil conditioner in horticulture; filtration"
+    ],
+    "locations": {
+      "egypt": [
+        "Not a typical Egyptian rock; pumice used in Egypt is usually imported"
+      ],
+      "world": [
+        "Mediterranean volcanic islands (Lipari, Santorini, Nisyros)",
+        "Turkey, Iceland, Indonesia, Japan, New Zealand",
+        "Cascades (USA), Mexico"
+      ]
+    },
+    "identify": [
+      "Extremely light and frothy, full of tiny gas bubbles (vesicular)",
+      "Usually pale: white, cream or light grey; rough, abrasive surface",
+      "Often floats on water",
+      "Scoria is similar but dark (red-brown to black) and heavier"
+    ],
+    "notes_source": "EarthComm sections: summarised in our own words from EarthComm: Project-Based Space and Earth System Science (It's About Time, 2012). Other sections: general geology references and Egyptian quarry literature. Check with your teacher.",
+    "earthcomm": {
+      "text": "Pumice is a frothy volcanic rock made mostly of bubble holes separated by thin walls. Its density is so low that it floats on water. It comes from gas-rich, silica-rich magma that erupts explosively; the book's example is a pumice sample from Mt. St. Helens (1980).",
+      "page": "Ch. 3, pp. 291-292"
+    }
+  },
+  "limestone": {
+    "uses": [
+      "Main raw material for cement and lime",
+      "Crushed stone for concrete aggregate and road base",
+      "Building and dimension stone (Egyptian trade names include Sunny Menia, Galala and Sinai Pearl)",
+      "Flux in steel making; lime for neutralising acidic soils; ground calcium carbonate filler for paper, paint and plastics"
+    ],
+    "locations": {
+      "egypt": [
+        "Giza Plateau (pyramids), Tura and Mokattam near Cairo",
+        "Minya region (Sunny Menia quarries, about 400 km south of Cairo)",
+        "Galala Mountain (Suez) and Sinai (Sinai Pearl; Wadi Nukhl, Gebel Egma)",
+        "Large areas of the Western and Eastern Deserts"
+      ],
+      "world": [
+        "Shallow warm seas such as the Bahamas and the Yucatan",
+        "Indiana (USA), the Paris Basin (France), Italy",
+        "Cliffs and karst landscapes in many countries"
+      ]
+    },
+    "identify": [
+      "Usually light grey, cream or yellow; fine-grained and often contains shell fossils",
+      "Soft: a steel knife scratches it easily (Mohs hardness about 3)",
+      "Fizzes with a drop of dilute hydrochloric acid (do this test only with your teacher)",
+      "Marble is similar but made of sparkling interlocking crystals; sandstone is gritty and does not fizz"
+    ],
+    "notes_source": "EarthComm sections: summarised in our own words from EarthComm: Project-Based Space and Earth System Science (It's About Time, 2012). Other sections: general geology references and Egyptian quarry literature. Check with your teacher.",
+    "earthcomm": {
+      "text": "Limestone is the most common chemical sedimentary rock. It is made of calcite (calcium carbonate), precipitated directly from seawater or built into shells by marine animals. It is usually deposited in warm, shallow oceans, so limestone shows that a shallow sea once covered the area. Calcite is soft, so limestone rounds off quickly in streams. Limestone is used to make cement and glass, and it is quarried in blocks as dimension stone.",
+      "page": "Ch. 3, pp. 300-302, 436; Ch. 7, pp. 795, 806"
+    }
+  },
+  "marble": {
+    "uses": [
+      "Sculpture, wall cladding, floors, stairs, countertops and monuments",
+      "Crushed marble as calcium carbonate filler (paper, paint, plastics) and for agriculture",
+      "Whiteness makes it valuable as a decorative stone"
+    ],
+    "locations": {
+      "egypt": [
+        "True marble occurs in the metamorphic basement of the Eastern Desert (Arabian-Nubian Shield)",
+        "Egypt's marble industry quarries along the Red Sea coast (Zafarana), Sinai, Minya, Assiut, Aswan and the Eastern Desert",
+        "Many Egyptian trade 'marbles' (Galala, Sunny) are actually limestone sold as marble"
+      ],
+      "world": [
+        "Carrara (Italy)",
+        "Greece (Pentelic, Paros), Turkey, Spain",
+        "India (Makrana), China, Vermont and Georgia (USA)"
+      ]
+    },
+    "identify": [
+      "Crystalline: sparkling, sugary interlocking calcite crystals",
+      "Usually white, grey or pink, often with swirling veins; no fossils or sand grains",
+      "Soft: a knife scratches it, and it fizzes with dilute acid (teacher-supervised test)",
+      "Quartzite is much harder and does not fizz; limestone is duller and often has fossils"
+    ],
+    "notes_source": "EarthComm sections: summarised in our own words from EarthComm: Project-Based Space and Earth System Science (It's About Time, 2012). Other sections: general geology references and Egyptian quarry literature. Check with your teacher.",
+    "earthcomm": {
+      "text": "Marble is metamorphosed limestone. The calcite survives but its crystals grow larger, and all fossils and original features are destroyed. It is usually light coloured and made of calcite crystals. It is widely used for buildings, statues and headstones because it is soft and easy to carve. Marble is removed in large blocks in dimension-stone quarries.",
+      "page": "Ch. 3, pp. 306, 308, 311, 322; Ch. 7, p. 806"
+    }
+  },
+  "quartzite": {
+    "uses": [
+      "Crushed stone for railway ballast and road aggregate",
+      "Hard-wearing cladding, paving, flooring and countertops",
+      "High-purity quartzite is a raw material for silica products, ferrosilicon and silicon metal, glass and refractory bricks"
+    ],
+    "locations": {
+      "egypt": [
+        "Gebel Ahmar near Cairo ('Red Mountain'), an ancient quarry of red quartzite (check local sources)",
+        "Quartz-rich sandstones silicified into quartzite in parts of the Eastern Desert and Sinai"
+      ],
+      "world": [
+        "Baraboo Range (Wisconsin, USA) and the Appalachians",
+        "Canadian Shield, Scandinavia",
+        "South Africa, India"
+      ]
+    },
+    "identify": [
+      "Very hard: a steel knife cannot scratch it, and it scratches glass",
+      "Grains are fused together, so it breaks through the grains with a smooth, glassy, sparkly surface (sandstone breaks around the grains)",
+      "Colours: white, grey, pink or red from iron minerals such as hematite",
+      "Does not fizz with acid, unlike marble"
+    ],
+    "notes_source": "EarthComm sections: summarised in our own words from EarthComm: Project-Based Space and Earth System Science (It's About Time, 2012). Other sections: general geology references and Egyptian quarry literature. Check with your teacher.",
+    "earthcomm": {
+      "text": "Quartzite is a weakly foliated or non-foliated metamorphic rock made of quartz crystals, usually light coloured. It forms from quartz sandstone. Quartz is a relatively hard mineral, so quartzite rounds off more slowly than limestone in streams.",
+      "page": "Ch. 3, pp. 306, 311, 436"
+    }
+  },
+  "sandstone": {
+    "uses": [
+      "Building and facing stone, paving, temples and monuments",
+      "Silica sand for glass and foundry moulds (from soft or crumbly sandstone)",
+      "Grindstones and abrasives",
+      "Porous sandstone stores groundwater, oil and gas (e.g. the Nubian Sandstone Aquifer)"
+    ],
+    "locations": {
+      "egypt": [
+        "Nubian Sandstone across southern Egypt, the Western Desert and Sinai",
+        "Aswan and Gebel el-Silsila (ancient quarries for temple stone)"
+      ],
+      "world": [
+        "Colorado Plateau (USA)",
+        "Petra (Jordan) and Uluru (Australia)",
+        "Scotland, Germany, India"
+      ]
+    },
+    "identify": [
+      "Made of visible rounded sand grains; feels gritty and grains rub off",
+      "Often in layers (beds); tan, red, yellow or white",
+      "Not fused like quartzite: a knife can scratch it and it breaks around the grains",
+      "Grains are far smaller than the pebbles of conglomerate; it does not fizz (except weakly if calcite cemented)"
+    ],
+    "notes_source": "EarthComm sections: summarised in our own words from EarthComm: Project-Based Space and Earth System Science (It's About Time, 2012). Other sections: general geology references and Egyptian quarry literature. Check with your teacher.",
+    "earthcomm": {
+      "text": "Sandstone is a clastic sedimentary rock made of sand-sized particles. It can form in a shallow ocean, on a beach, in a desert or in a river. Sandstone deposited as dune sand records a dry climate. Its pore spaces can hold oil and gas, so some sandstones are reservoir rocks. It is quarried as dimension stone.",
+      "page": "Ch. 3, pp. 300-302; Ch. 7, pp. 754-755, 806"
+    }
+  },
+  "conglomerate": {
+    "uses": [
+      "Crushed stone for aggregate and road base; uncemented gravel is a major concrete material",
+      "Decorative and building stone (for example 'puddingstone')",
+      "Some conglomerates host gold and uranium (Witwatersrand, South Africa)"
+    ],
+    "locations": {
+      "egypt": [
+        "Coarse sedimentary sequences of the Eastern Desert such as the Hammamat series (check local sources)",
+        "Gravel terraces along the Nile and wadis"
+      ],
+      "world": [
+        "Witwatersrand (South Africa)",
+        "Hertfordshire (England, puddingstone)",
+        "Alpine foothills, Scotland, Colorado"
+      ]
+    },
+    "identify": [
+      "Rounded, water-worn pebbles and cobbles set in finer cement (sand or mud)",
+      "Pebbles are different rock types and larger than 2 mm: a 'pebbly' look",
+      "Breccia looks similar but its fragments are angular, not rounded",
+      "Sandstone has only fine sand grains"
+    ],
+    "notes_source": "EarthComm sections: summarised in our own words from EarthComm: Project-Based Space and Earth System Science (It's About Time, 2012). Other sections: general geology references and Egyptian quarry literature. Check with your teacher.",
+    "earthcomm": {
+      "text": "Conglomerate is a clastic sedimentary rock made of gravel-sized particles, from small pebbles to large boulders. Gravel needs fast-flowing water to be moved, so conglomerate points to energetic water such as rivers. When conglomerate is metamorphosed, its pebbles can be stretched out.",
+      "page": "Ch. 3, pp. 300, 310"
+    }
+  },
+  "gneiss": {
+    "uses": [
+      "Crushed stone for aggregate and road base",
+      "Banded decorative stone for cladding, paving and countertops",
+      "Ancient Egypt: 'Chephren gneiss' was used for royal statues and vessels"
+    ],
+    "locations": {
+      "egypt": [
+        "Basement complex of the Eastern Desert and Sinai",
+        "Chephren's Quarry in the Western (Nubian) Desert, ancient source of statue stone"
+      ],
+      "world": [
+        "Canadian Shield and Greenland",
+        "Scandinavia, Scotland (Lewisian gneiss)",
+        "Adirondacks (USA), India"
+      ]
+    },
+    "identify": [
+      "Banded: alternating light layers (quartz, feldspar) and dark layers (mica, hornblende)",
+      "Coarse crystals like granite, but arranged in bands (foliated)",
+      "Harder and less flaky than schist, which splits easily along shiny mica layers",
+      "Granite has no banding"
+    ],
+    "notes_source": "EarthComm sections: summarised in our own words from EarthComm: Project-Based Space and Earth System Science (It's About Time, 2012). Other sections: general geology references and Egyptian quarry literature. Check with your teacher.",
+    "earthcomm": {
+      "text": "Gneiss is a strongly foliated metamorphic rock, medium to coarse grained, often with alternating layers of light and dark minerals. Its original rock can be granite, rhyolite, some sandstones or some volcanic rocks. Because it is layered it can break down faster than non-layered granite.",
+      "page": "Ch. 3, pp. 306, 310; p. 436"
+    }
+  }
+}

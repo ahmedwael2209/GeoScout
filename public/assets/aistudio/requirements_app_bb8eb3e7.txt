@@ -1,0 +1,7 @@
+flask
+requests
+pillow
+numpy
+opencv-python
+# on the Raspberry Pi (no screen) use opencv-python-headless instead of opencv-python
+# model runtime: ai-edge-litert (recommended) or the tensorflow package that is already installed

@@ -1,0 +1,190 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Private authenticated student profile containing account metadata and email.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "displayName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "email": {
+          "type": "string",
+          "format": "email",
+          "maxLength": 160
+        },
+        "photoUrl": {
+          "type": "string",
+          "maxLength": 500
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["userId", "displayName", "email", "photoUrl", "createdAt", "updatedAt"]
+    },
+    "LeaderboardEntry": {
+      "title": "LeaderboardEntry",
+      "description": "Public student progress and quiz ranking document containing no email or PII.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "displayName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "photoUrl": {
+          "type": "string",
+          "maxLength": 500
+        },
+        "points": {
+          "type": "integer"
+        },
+        "level": {
+          "type": "integer"
+        },
+        "correctCount": {
+          "type": "integer"
+        },
+        "wrongCount": {
+          "type": "integer"
+        },
+        "streak": {
+          "type": "integer"
+        },
+        "bestStreak": {
+          "type": "integer"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "userId",
+        "displayName",
+        "photoUrl",
+        "points",
+        "level",
+        "correctCount",
+        "wrongCount",
+        "streak",
+        "bestStreak",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "QuizAttempt": {
+      "title": "QuizAttempt",
+      "description": "Immutable record of a student's rock identification quiz attempt.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "actualKey": {
+          "type": "string",
+          "enum": [
+            "andesite",
+            "basalt",
+            "conglomerate",
+            "gabbro",
+            "gneiss",
+            "granite",
+            "limestone",
+            "marble",
+            "obsidian",
+            "pumice",
+            "quartzite",
+            "sandstone"
+          ]
+        },
+        "guessedKey": {
+          "type": "string",
+          "enum": [
+            "andesite",
+            "basalt",
+            "conglomerate",
+            "gabbro",
+            "gneiss",
+            "granite",
+            "limestone",
+            "marble",
+            "obsidian",
+            "pumice",
+            "quartzite",
+            "sandstone"
+          ]
+        },
+        "correct": {
+          "type": "boolean"
+        },
+        "pointsAwarded": {
+          "type": "integer"
+        },
+        "levelAtAttempt": {
+          "type": "integer"
+        },
+        "confidence": {
+          "type": "number"
+        },
+        "mode": {
+          "type": "string",
+          "enum": ["scan", "challenge"]
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "userId",
+        "actualKey",
+        "guessedKey",
+        "correct",
+        "pointsAwarded",
+        "levelAtAttempt",
+        "confidence",
+        "mode",
+        "createdAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Private owner-only user account records containing email."
+    },
+    "/users/{userId}/quizAttempts/{attemptId}": {
+      "schema": { "$ref": "#/entities/QuizAttempt" },
+      "description": "Immutable quiz attempt history belonging strictly to the owning student."
+    },
+    "/leaderboard/{userId}": {
+      "schema": { "$ref": "#/entities/LeaderboardEntry" },
+      "description": "Non-PII student scores, levels, and streaks for class rankings."
+    }
+  }
+}
